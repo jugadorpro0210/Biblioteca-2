@@ -1,0 +1,5 @@
+{
+  "name": "Laberinto Mágico",
+  "description": "Un juego de laberinto de 10 niveles con dificultad creciente.",
+  "requestFramePermissions": []
+}
